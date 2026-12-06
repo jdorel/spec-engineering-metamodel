@@ -4,54 +4,7 @@
 
 ## Diagram
 
-Métamodèle : ecosystem et software en 3 parties. Le diagramme original est un widget du doc. Cette version Mermaid reprend ses blocs et ses cardinalités.
-
-```mermaid
-flowchart TB
-  subgraph ECO[Ecosystem]
-    ER[ecosystem_responsability]
-  end
-  subgraph SW[Software]
-    subgraph FON[Fonctionnel]
-      MA[Mandat]
-      FE[feature]
-    end
-    subgraph UX[Design - User Experience]
-      PA[Parcours]
-      ET[Étape]
-    end
-    subgraph UI[Design - User Interface]
-      IF[Interface]
-      UC[UI Component]
-    end
-    subgraph ES[Engineering - Software]
-      SA[Software Architecture]
-      SC[Software Component]
-      TE[technology]
-      AR[architecture]
-    end
-    subgraph ED[Engineering - Data]
-      UP[UML Package]
-      CL[Classe]
-      AT[Attribut]
-      RE[Relation]
-    end
-  end
-  ER -->|1:1| MA
-  MA -->|N:1 attribué à| S[Software]
-  FE -->|N:1| MA
-  PA <-->|N:N implémente| FE
-  PA -->|1:N| ET
-  ET -->|N:1| IF
-  IF <-->|N:N| UC
-  SA -->|1:1| S
-  SA -->|1:N| SC
-  SC -->|1:1| TE
-  SC -->|1:1| AR
-  UP -->|1:N| CL
-  CL -->|1:N| AT
-  RE -->|N:M| CL
-```
+![Métamodèle : ecosystem et software en 3 parties](../diagrams/logical_schema.svg)
 
 ## Éléments
 

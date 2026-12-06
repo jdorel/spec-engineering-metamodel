@@ -9,4 +9,4 @@ Export Markdown du doc « Spécification – Specification Tool ». Un dossier p
 - [software_engineering](software_engineering.md)
 - [Questions ouvertes](questions-ouvertes.md)
 
-Les diagrammes (widgets du doc) sont remplacés par des approximations Mermaid.
+Les diagrammes (widgets du doc) sont exportés en SVG dans [diagrams](diagrams).
